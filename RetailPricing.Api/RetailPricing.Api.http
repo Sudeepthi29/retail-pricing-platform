@@ -1,0 +1,38 @@
+@RetailPricing.Api_HostAddress = http://localhost:5020
+
+
+###
+POST {{RetailPricing.Api_HostAddress}}/api/Products
+Content-Type: application/json
+{
+  "SKU" : "A2",
+  "Name" : "Pepsi",
+  "Description" : "Bevarage"
+}
+###
+POST {{RetailPricing.Api_HostAddress}}/api/Stores
+Content-Type: application/json
+{
+  "StoreCode" : "SK001",
+  "Name":"Store 1"
+}
+###
+POST {{RetailPricing.Api_HostAddress}}/api/store-prices/
+Content-Type: application/json
+{
+  "StoreCode" : "SK001",
+  "SKU":"A2",
+  "Price":"20",
+  "ChangedBy":"Admin"
+
+}
+###
+PUT {{RetailPricing.Api_HostAddress}}/api/store-prices
+Content-Type: application/json
+{
+  "storePriceId": "172cd189-bc26-4353-ac9f-60327d3733bc",
+  "price": 30.00,
+  "rowVersion": "AAAAAAAA2ss="
+}
+###
+GET {{RetailPricing.Api_HostAddress}}/api/store-prices

@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="RetailPricing.Api/RetailPricing.Api.csproj" Id="5fe1f902-e767-44b5-8869-3900f71a3660" />
+    <Project Path="RetailPricing.Application/RetailPricing.Application.csproj" Id="502fcf05-b6f8-44dc-b402-cffb4c7377be" />
+    <Project Path="src/RetailPricing.Domain/RetailPricing.Domain.csproj" />
+    <Project Path="src/RetailPricing.Infrastructure/RetailPricing.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RetailPricing.Domain.Tests/RetailPricing.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
